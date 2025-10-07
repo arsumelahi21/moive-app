@@ -66,12 +66,10 @@ cd backend
 npm install
 
 The backend uses the **OMDb API** for movie data.
-
-> 🔑 **Note:** An OMDb API key is already included in the file for testing purposes.
-> we can replace it later with your .env in production
-
 npm run start:dev
 ````
+> **Note:** An OMDb API key is already included in the file for testing purposes.
+> we can replace it later with your .env in production
 
 Backend runs on **[http://localhost:3001](http://localhost:3001)**
 
