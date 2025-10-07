@@ -1,0 +1,82 @@
+# ============================================================
+# 🎬 Movie Search + Favorites App
+# One .gitignore for BOTH:
+#   - backend (NestJS)
+#   - frontend (Next.js 14)
+# ============================================================
+
+# ------------------------------
+# Node.js dependencies
+# ------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ------------------------------
+# Build output
+# ------------------------------
+dist/
+build/
+.next/
+out/
+.cache/
+coverage/
+*.tsbuildinfo
+
+# ------------------------------
+# Environment files
+# ------------------------------
+.env
+.env.*
+backend/.env
+frontend/.env
+frontend/.env.*
+backend/.env.*
+
+# ------------------------------
+# Logs & temp
+# ------------------------------
+*.log
+*.pid
+*.seed
+*.pid.lock
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# ------------------------------
+# OS / Editor / Misc
+# ------------------------------
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+.AppleDouble
+.LSOverride
+ehthumbs.db
+Icon?
+Desktop.ini
+
+# ------------------------------
+# Next.js specific
+# ------------------------------
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+frontend/.turbo/
+frontend/public/build/
+
+# ------------------------------
+# NestJS specific
+# ------------------------------
+backend/dist/
+backend/logs/
+backend/*.log
+backend/.env
